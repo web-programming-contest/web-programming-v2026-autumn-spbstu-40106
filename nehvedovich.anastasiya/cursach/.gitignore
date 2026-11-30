@@ -1,0 +1,4 @@
+node_modules/
+frontend/assets/Rubik.ttf
+backend/data/*.tmp
+__pycache__/

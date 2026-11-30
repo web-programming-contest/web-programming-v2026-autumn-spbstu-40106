@@ -1,0 +1,15 @@
+{
+    "name": "gadget-hub-coursework",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "engines": {
+        "node": ">=20"
+    },
+    "scripts": {
+        "frontend": "node frontend/server.mjs",
+        "backend": "node backend/server.mjs",
+        "test": "node --test tests/api.test.mjs",
+        "check": "node --check frontend/app.js && node --check backend/server.mjs && node --check frontend/server.mjs"
+    }
+}

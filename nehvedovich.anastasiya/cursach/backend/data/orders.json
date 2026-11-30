@@ -1,0 +1,48 @@
+[
+  {
+    "items": [
+      {
+        "id": 21,
+        "name": "Чехол-подвеска силиконовый с карабином, желтый",
+        "price": 490,
+        "quantity": 1
+      },
+      {
+        "id": 22,
+        "name": "Беспроводная акустика, серый",
+        "price": 4990,
+        "quantity": 2
+      }
+    ],
+    "phone": "+79042167419",
+    "email": "arc@gmail.com",
+    "delivery": "pickup",
+    "address": "",
+    "payment": "cash",
+    "packaging": false,
+    "total": 10470,
+    "count": 3,
+    "id": 2,
+    "date": "2026-11-30T14:16:36.268Z"
+  },
+  {
+    "items": [
+      {
+        "id": 25,
+        "name": "Умная лампа",
+        "price": 2499,
+        "quantity": 1
+      }
+    ],
+    "phone": "+79042167419",
+    "email": "arcoirius09@gmail.com",
+    "delivery": "delivery",
+    "address": "sdfsdfsf",
+    "payment": "card",
+    "packaging": true,
+    "total": 2499,
+    "count": 1,
+    "id": 1,
+    "date": "2026-11-30T14:04:09.289Z"
+  }
+]
