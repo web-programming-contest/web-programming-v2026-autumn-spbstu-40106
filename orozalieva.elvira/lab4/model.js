@@ -26,7 +26,7 @@ export class BlogPost {
 }
 
 // 1. Группировка по тегам (Map)
-export function groupPostsByTags(posts) {
+export function groupPostsByTag(posts) {
   const map = new Map();
   posts.forEach((post) => {
     if (post.tags) {
@@ -68,7 +68,7 @@ export function groupPostsByCommentCount(posts) {
 }
 
 // 4. Возвращает МАССИВ постов (как и просит робот)
-export function groupPostsByTag(posts, tag) {
+export function findPostsByTag(posts, tag) {
   if (!Array.isArray(posts)) {
     return [];
   }
@@ -84,7 +84,7 @@ export function groupPostsByTag(posts, tag) {
 }
 
 // 5. Список всех авторов (Array)
-export function getAllCommentAuthors(posts) {
+export function getCommentAuthors(posts) {
   const authors = [];
   posts.forEach((post) => {
     if (post.comments) {
