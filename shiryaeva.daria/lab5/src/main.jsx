@@ -1,5 +1,5 @@
-import React, { StrictMode, useState } from 'react';
-import { createRoot } from 'react-dom/client';
+import React, {StrictMode, useState} from 'react';
+import {createRoot} from 'react-dom/client';
 import './styles.css';
 
 function calculate(left, right, operation) {
