@@ -48,10 +48,11 @@ section {
 }
 
 /* < 768px — вертикальное меню */
-@media (max-width: 767px) {
+@media (width < 768px) {
   .nav-menu {
     flex-direction: column;
   }
+
   .nav-menu li {
     border-bottom: 1px solid #34495e;
   }
