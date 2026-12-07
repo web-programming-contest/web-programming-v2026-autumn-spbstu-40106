@@ -1,0 +1,194 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f4f6;
+  color: #222;
+}
+
+header {
+  background: #263b5e;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+}
+
+main {
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+}
+
+section {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.06);
+}
+
+h2 {
+  margin-top: 0;
+  color: #263b5e;
+}
+
+input,
+select {
+  padding: 10px;
+  margin: 5px 3px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+button {
+  padding: 10px 14px;
+  margin: 5px 3px;
+  border: none;
+  border-radius: 5px;
+  background: #365d96;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #294873;
+}
+
+.post-card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  border-left: 5px solid #365d96;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.06);
+}
+
+.post-card h3 {
+  margin-top: 0;
+  color: #263b5e;
+}
+
+.post-info {
+  color: #777;
+  font-size: 14px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  background: #e4ecf8;
+  color: #263b5e;
+  border-radius: 15px;
+  font-size: 13px;
+}
+
+.tag button {
+  margin: 0;
+  padding: 0 4px;
+  background: transparent;
+  color: #263b5e;
+  font-weight: bold;
+}
+
+.tag button:hover {
+  color: #c62828;
+  background: transparent;
+}
+
+.inline-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 12px 0;
+}
+
+.inline-form input {
+  flex: 1;
+  min-width: 130px;
+}
+
+.comments {
+  padding-left: 22px;
+}
+
+.comments li {
+  margin-bottom: 8px;
+}
+
+.post-actions {
+  margin-top: 15px;
+}
+
+.danger {
+  background: #c0392b;
+}
+
+.danger:hover {
+  background: #922b21;
+}
+
+.message {
+  color: #276738;
+  font-weight: bold;
+}
+
+.statistics-output {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+}
+
+.empty {
+  padding: 20px;
+  text-align: center;
+  color: #777;
+  background: white;
+  border-radius: 8px;
+}
+
+@media (width <= 600px) {
+  main {
+    width: 94%;
+    margin: 15px auto;
+  }
+
+  section {
+    padding: 15px;
+  }
+
+  input,
+  select {
+    width: 100%;
+    margin: 5px 0;
+  }
+
+  button {
+    max-width: 100%;
+  }
+
+  .inline-form {
+    flex-direction: column;
+  }
+
+  .inline-form input {
+    width: 100%;
+  }
+}

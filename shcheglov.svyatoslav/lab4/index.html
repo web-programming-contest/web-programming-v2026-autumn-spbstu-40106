@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Мой блог</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Мой блог</h1>
+    </header>
+
+    <main>
+      <section class="controls">
+        <h2>Добавить пост</h2>
+
+        <form id="postForm" data-testid="entity-form">
+          <input
+            type="number"
+            id="postId"
+            name="id"
+            placeholder="ID поста"
+            required
+          />
+
+          <input
+            type="text"
+            id="postTitle"
+            name="title"
+            placeholder="Название поста"
+            required
+          />
+
+          <input
+            type="text"
+            id="postTags"
+            name="tags"
+            placeholder="Теги через запятую"
+          />
+
+          <button type="submit">Добавить пост</button>
+        </form>
+      </section>
+
+      <section class="filters">
+        <h2>Поиск и фильтрация</h2>
+
+        <input type="text" id="searchTag" placeholder="Введите тег" />
+
+        <button type="button" id="searchButton">Найти по тегу</button>
+
+        <select id="commentFilter">
+          <option value="0">0 комментариев</option>
+          <option value="1">1 комментарий</option>
+          <option value="2">2 комментария</option>
+          <option value="3">3 комментария</option>
+        </select>
+
+        <button type="button" id="filterButton">Фильтр по комментариям</button>
+
+        <button type="button" id="showAllButton">Показать все посты</button>
+      </section>
+
+      <section class="statistics">
+        <h2>Статистика</h2>
+        <button type="button" id="statsButton">Показать статистику</button>
+        <pre id="statistics" class="statistics-output"></pre>
+      </section>
+
+      <p id="message" class="message"></p>
+
+      <section>
+        <h2>Публикации</h2>
+        <div id="postsContainer" data-testid="entity-list"></div>
+      </section>
+    </main>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
