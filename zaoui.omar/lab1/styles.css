@@ -1,0 +1,58 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  background: #f5f5f5;
+}
+
+section {
+  background: #fff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+/* ---------- Задача 1: адаптивное меню ---------- */
+.navbar {
+  background: #2c3e50;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.nav-menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex; /* горизонтальное меню */
+}
+
+.nav-menu li {
+  flex: 1;
+}
+
+.nav-menu a {
+  display: block;
+  padding: 15px;
+  text-align: center;
+  color: #fff;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.nav-menu a:hover {
+  background: #34495e;
+}
+
+/* < 768px — вертикальное меню */
+@media (max-width: 767px) {
+  .nav-menu {
+    flex-direction: column;
+  }
+  .nav-menu li {
+    border-bottom: 1px solid #34495e;
+  }
+}
