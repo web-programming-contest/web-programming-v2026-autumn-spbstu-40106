@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Лабораторная работа 4</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Лабораторная работа 4</h1>
+      <form class="form" data-testid="entity-form">
+        <div class="form-field">
+          <label>Марка</label>
+          <input
+            type="text"
+            name="make"
+            placeholder="Марка машины..."
+            required
+          />
+        </div>
+        <div class="form-field">
+          <label>Модель</label>
+          <input
+            type="text"
+            name="model"
+            placeholder="Модель машины..."
+            required
+          />
+        </div>
+        <div class="form-field">
+          <label for="new-car-owners">Владельцы (через запятую)</label>
+          <input
+            id="new-car-owners"
+            type="text"
+            name="owners"
+            placeholder="Владелец 1, Владелец 2, ..."
+          />
+        </div>
+        <div class="form-actions">
+          <button class="danger" type="reset">Очистить</button>
+          <button type="submit">Добавить</button>
+        </div>
+      </form>
+      <section
+        class="card-grid"
+        data-testid="entity-list"
+        aria-label="Список элементов"
+      ></section>
+    </main>
+    <dialog>
+      <form method="dialog" class="card">
+        <h3>Добавить владельца</h3>
+        <div class="form-field">
+          <label>Владелец</label>
+          <input type="text" name="owner" placeholder="Владелец..." required />
+        </div>
+        <div class="form-actions">
+          <button type="button" class="danger">Отмена</button>
+          <button type="submit">Добавить</button>
+        </div>
+      </form>
+    </dialog>
+    <template data-template="car-card">
+      <div class="card" data-testid="entity-card">
+        <h2 data-make>Марка</h2>
+        <p data-model></p>
+        <div data-owners class="card-owners"></div>
+        <div class="card-actions">
+          <button
+            type="button"
+            class="danger"
+            data-delete
+            data-testid="delete-entity"
+          >
+            Удалить машину
+          </button>
+          <button type="button" data-add-owner>Добавить владельца</button>
+        </div>
+      </div>
+    </template>
+    <template data-template="car-card-owners">
+      <div class="card-owner">
+        <p data-owner></p>
+        <button type="button" data-owner-delete class="danger">Удалить</button>
+      </div>
+    </template>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
