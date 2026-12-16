@@ -1,0 +1,86 @@
+* {
+  box-sizing: border-box;
+}
+
+h1 {
+  font-family: system-ui, cursive;
+  text-align: center;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: system-ui, sans-serif;
+}
+
+input,
+select,
+button,
+label {
+  font: inherit;
+}
+
+label {
+  font:
+    20px system-ui,
+    Helvetica,
+    Arial,
+    sans-serif;
+}
+
+button {
+  block-size: 30px;
+}
+
+select {
+  block-size: 30px;
+}
+
+input {
+  block-size: 30px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+form div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+form input,
+form select {
+  flex: 1;
+  min-width: 0;
+}
+
+.order-card {
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 10px;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.51);
+}
+
+.items {
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 10px;
+}
+
+.delete-button {
+  border-radius: 6px;
+  padding: 6px 12px;
+  margin: 5px;
+}
+
+.delete-button:hover {
+  background-color: #d63028;
+}
